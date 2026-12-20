@@ -4,7 +4,7 @@ Aplicação web que recebe a foto de um comprovante, envia para uma inteligênci
 
 ![Tela do Gasto na Foto](gastodafoto.png)
 
-**Ver funcionando:** https://samuelfilgueiradev.github.io/gasto-na-foto/
+**Ver funcionando:** https://projeto-foto.netlify.app/
 
 ## O problema que ele resolve
 
