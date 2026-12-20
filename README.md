@@ -2,7 +2,7 @@
 
 Aplicação web que recebe a foto de um comprovante, envia para uma inteligência artificial e mostra as informações da compra, somando os seus gastos automaticamente.
 
-![Tela do Gasto na Foto](gta.jfif)
+![Tela do Gasto na Foto](gastodafoto.png)
 
 **Ver funcionando:** https://samuelfilgueiradev.github.io/gasto-na-foto/
 
