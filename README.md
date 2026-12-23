@@ -4,7 +4,7 @@ Aplicação web que recebe a foto de um comprovante, envia para uma inteligênci
 
 ![Tela do Gasto na Foto](gastodafoto.png)
 
-**Ver funcionando:** https://projeto-foto.netlify.app/
+**Ver funcionando:** [projeto-foto.netlify.app](https://projeto-foto.netlify.app/)
 
 ## O problema que ele resolve
 
@@ -19,16 +19,20 @@ Anotar cada gasto à mão dá trabalho e a gente esquece. Com o Gasto na Foto, b
 
 ## Tecnologias usadas
 
-- **HTML**: estrutura da página
-- **CSS**: visual da página
-- **JavaScript**: a lógica do programa e a comunicação com a IA
-- **Puter.js**: biblioteca usada para conectar a página à inteligência artificial
+- **HTML:** estrutura da página
+- **CSS:** visual da página
+- **JavaScript:** a lógica do programa
+- **Puter.js:** biblioteca usada para conectar a página à inteligência artificial
 
-## O que eu aprendi fazendo
+## Como foi feito
 
-- Como uma página web pode enviar uma imagem e receber a resposta de uma IA
-- Como pegar essa resposta e mostrá-la na tela com JavaScript
-- Como somar valores e atualizar a página sem recarregar
+Este projeto foi feito durante o evento **Missão Programação com IA do Zero**, da Dev Club. Eu acompanhei a aula ao vivo e escrevi o código no meu próprio computador, enquanto o professor explicava. Quando aparecia um erro, como uma vírgula faltando ou um trecho de código errado, eu mesmo encontrava e corrigia.
+
+## O que eu aprendi
+
+- Como conectar uma página web a uma IA usando uma biblioteca (Puter.js)
+- Como pegar a resposta da IA e mostrá-la na tela com JavaScript
+- Como encontrar e corrigir erros pequenos no meu próprio código
 
 ## Observação
 
